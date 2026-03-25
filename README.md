@@ -13,6 +13,7 @@
 
 ---
 
+<div align="center">
 <table>
   <tr>
     <td width="25%" align="center"><strong>100%</strong><br><sub>JOB SUCCESS</sub></td>
@@ -21,6 +22,7 @@
     <td width="25%" align="center"><strong>17</strong><br><sub>JOBS COMPLETED</sub></td>
   </tr>
 </table>
+</div>
 
 ---
 
