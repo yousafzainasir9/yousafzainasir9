@@ -19,7 +19,7 @@
     <td width="25%" align="center"><strong>100%</strong><br><sub>JOB SUCCESS</sub></td>
     <td width="25%" align="center"><strong>$100K+</strong><br><sub>TOTAL EARNED</sub></td>
     <td width="25%" align="center"><strong>8,379</strong><br><sub>HOURS BILLED</sub></td>
-    <td width="25%" align="center"><strong>17</strong><br><sub>JOBS COMPLETED</sub></td>
+    <td width="25%" align="center"><strong>19</strong><br><sub>JOBS COMPLETED</sub></td>
   </tr>
 </table>
 </div>
